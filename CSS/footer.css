@@ -1,0 +1,11 @@
+.footer {
+  margin-top: 10px;
+  padding: 2rem;
+  background-color: var(--color-grey);
+  color: var(--color-text-bright);
+}
+
+.footer__title {
+  font-size: 24px;
+  font-family: var(--font-h);
+}

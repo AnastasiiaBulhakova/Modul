@@ -1,0 +1,50 @@
+@import url(base.css);
+@import url(reset.css);
+@import url(content.css);
+@import url(header.css);
+@import url(footer.css);
+@import url(sidebar.css);
+
+.page {
+  background: white;
+  color: black;
+  font-size: 16px;
+  font-family: var(--font);
+  font-weight: 600;
+}
+
+.layout {
+  height: 100%;
+}
+
+.layout__sidebar {
+  padding: 1rem;
+}
+
+
+.layout__footer {
+
+  padding-right: 0;
+}
+
+.layout__main {
+  min-height: 50vh;
+}
+
+.layout__extra {
+  background-color: var(--color-grey);
+  color: white;
+}
+
+
+@media (max-width: 768px) {
+  .container-fluid {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+a:hover {
+  font-style: italic;
+  font-weight: bold;
+}

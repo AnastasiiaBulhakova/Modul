@@ -1,0 +1,32 @@
+.content {
+  margin: 30px 0;
+}
+
+.content__title {
+  font-size: 32px;
+  font-family: var(--font-h);
+  margin-bottom: 30px;
+}
+
+.content__second_title {
+  font-size: 30px;
+  font-family: var(--font-h);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.content__img__column {
+  max-width: 100%;
+  margin-bottom: 20px;
+  object-fit: cover;
+  aspect-ratio: 4/3;
+
+}
+
+.content__text {
+  font-size: 20px;
+}
+
+.content--right {
+  padding-top: 50px;
+}
